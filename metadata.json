@@ -1,0 +1,5 @@
+{
+  "name": "Golf Caddy & Coach Agent",
+  "description": "A conversational AI golf caddy and coach using the Gemini Live API, featuring real-time voice interaction, GPS location, weather, and personalized club distances.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"]
+}
